@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Opt-in and consent - Home Automation Alerts</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}nav{margin:1.5rem 0;padding-top:1rem;border-top:1px solid #ddd;font-size:.95rem}nav a{margin-right:1rem}blockquote{margin:1rem 0;padding:.75rem 1rem;background:#f6f6f6;border-left:3px solid #999}ol li{margin-bottom:.5rem}</style></head>
+<body>
+<h1>Opt-in and consent &mdash; Home Automation Alerts</h1>
+<p><em>Last updated: September 1, 2026</em></p>
+<p>This page documents every method by which a person can opt in to the "Home Automation Alerts" SMS program, and the exact disclosure that the person receives before consent.</p>
+<h2>There is one opt-in method</h2>
+<p>The program has exactly one opt-in path: a spoken request and confirmation, in person, between the program operator and an adult member of the household. The program has no web form, no keyword, no application, no purchase flow, no paper form, and no third-party source of numbers. No number can enter the program by any other route.</p>
+<h2>The complete opt-in workflow</h2>
+<ol>
+<li>The operator asks an adult member of the household if that person wants to receive the automated alerts.</li>
+<li>The operator reads the full disclosure below aloud to that person, word for word.</li>
+<li>The person confirms consent with a spoken "yes". Silence is not consent. A person who does not answer is not added.</li>
+<li>The operator writes the date, the name of the person, and the mobile number in a private consent record.</li>
+<li>The operator types the mobile number by hand into the configuration file of the Home Assistant server and restarts the notification service.</li>
+<li>The application then sends alerts to that number when a sensor reports a condition that needs attention.</li>
+</ol>
+<h2>The disclosure, word for word</h2>
+<blockquote>
+<p>"I want to add your mobile number to Home Automation Alerts. This is an automated text message program that I operate. Our Home Assistant server sends the messages by itself when a sensor in the house reports a problem, for example a water leak, a freezer that is too warm, or a door left open. Nobody writes these texts. The computer sends them.</p>
+<p>Message frequency varies with what the sensors report, and is typically fewer than 30 messages each month. Message and data rates may apply according to your mobile carrier plan.</p>
+<p>You can stop the messages at any time. Reply STOP to any message and the messages end. Reply HELP for help. You do not have to agree to this. Nothing else changes if you say no.</p>
+<p>The privacy policy is at chrisdowns.github.io/sms-policy/privacy.html and the terms are at chrisdowns.github.io/sms-policy/terms.html. Your number is not shared with anyone for marketing.</p>
+<p>Do you agree to receive these automated text messages?"</p>
+</blockquote>
+<h2>Consent is active and voluntary</h2>
+<p>Consent is never assumed and is never pre-selected. There is no checkbox on any page of this site, and therefore no pre-checked box. Consent to this program is not a condition of anything: no purchase, no account, and no service depends on it. A person who declines receives no messages.</p>
+<h2>How to opt out</h2>
+<p>Reply <strong>STOP</strong> to any message. The messaging service blocks further messages to that number immediately, and the operator deletes the number from the server configuration. Reply <strong>HELP</strong> to receive the program name and this support address. A person can also ask for removal by email to <a href="mailto:downs.business@gmail.com">downs.business@gmail.com</a>.</p>
+<h2>Example of a message that this program sends</h2>
+<blockquote><p>Home Automation Alerts: Water leak detected at the water heater, 3:45 PM. Reply STOP to unsubscribe.</p></blockquote>
+<nav><a href="index.html">Program overview</a><a href="consent.html">Opt-in &amp; consent</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav>
+</body></html>
